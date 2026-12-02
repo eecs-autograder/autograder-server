@@ -1,6 +1,8 @@
 name: Lint & Test Autograder Server
 
-on: [push]
+on:
+  pull_request:
+  workflow_dispatch:
 
 jobs:
   lint:
